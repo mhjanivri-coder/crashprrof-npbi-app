@@ -1,0 +1,5 @@
+Applied ICAR dashboard fixes on latest working app:
+- Financial year and calendar year dropdowns now use correct value/label pairs
+- Monthly FY summary now reads calvingParities, exitDate/status, and dryDate consistently
+- Annual Summary block removed as requested
+- Built from latest uploaded working codebase
